@@ -73,6 +73,11 @@
       <td>Rust · Tauri</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/autoDeploymentModel/adm-go"><b>ADM-Go</b></a><br><sub>Wails v3 桌面版</sub></td>
+      <td>ADM 桌面端的 Go 实现：与 Tauri 版 ADM 的页面、交互、配置与数据保持一致，复用同一套 admAgent 服务端与本地模型运行时</td>
+      <td>Go · Wails v3</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/autoDeploymentModel/hybrid-desktop-frontend"><b>hybrid-desktop-frontend</b></a><br><sub>可复用前端框架 Skill</sub></td>
       <td>从 ADM 桌面端抽离的零框架前端骨架，同一套代码可跑在 Tauri 2 / Wails v3 / Electron 等混合开发框架上</td>
       <td>原生 HTML / CSS / ESM</td>
